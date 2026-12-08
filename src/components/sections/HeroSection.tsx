@@ -203,7 +203,7 @@ export function HeroSection() {
             {/* Primary CTAs + Social Icon Buttons */}
             <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:flex-wrap sm:items-center">
               <a
-                href="#projects"
+                href="#case-studies"
                 className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[var(--primary)] px-5 py-3 text-base font-semibold text-white shadow-sm transition-opacity hover:opacity-95 sm:w-auto"
               >
                 <span>View case studies</span>

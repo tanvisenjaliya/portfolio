@@ -13,7 +13,7 @@ import { useCommandMenu } from "./Providers";
 
 const NAV_LINKS = [
   { href: "/#transformations", label: "Before → After" },
-  { href: "/#projects", label: "Case Studies" },
+  { href: "/#case-studies", label: "Case Studies" },
   { href: "/#timeline", label: "Experience" },
   { href: "/#skills", label: "Skills" },
   { href: "/#contact", label: "Contact" },

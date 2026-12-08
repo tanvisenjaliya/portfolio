@@ -1,14 +1,16 @@
 "use client";
 
+import Link from "next/link";
 import { ArrowUpRight, Sparkles, X } from "lucide-react";
-import { PROJECTS, SKILLS, TIMELINE } from "@/data/site";
+import { PROJECTS } from "@/data/projects";
+import { SKILLS, TIMELINE } from "@/data/site";
 import { useSkillFilter } from "../Providers";
 import { Reveal } from "../Reveal";
 
 function resolveReference(id: string): { label: string; href: string } | null {
-  const project = PROJECTS.find((p) => p.id === id);
+  const project = PROJECTS.find((p) => p.slug === id);
   if (project) {
-    return { label: project.title, href: `#project-${project.id}` };
+    return { label: project.shortTitle, href: `/projects/${project.slug}` };
   }
   const role = TIMELINE.find((t) => t.id === id);
   if (role) {
@@ -72,14 +74,14 @@ export function SkillsSection() {
               {resolvedTargets.length > 0 && (
                 <div className="flex flex-wrap gap-2">
                   {resolvedTargets.map((target) => (
-                    <a
+                    <Link
                       key={target.href}
                       href={target.href}
                       className="inline-flex min-h-[44px] items-center gap-1 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--primary)] hover:text-[var(--primary-bright)]"
                     >
                       <span>{target.label}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </a>
+                    </Link>
                   ))}
                 </div>
               )}

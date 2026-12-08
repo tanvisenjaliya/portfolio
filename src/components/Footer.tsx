@@ -22,14 +22,9 @@ export function Footer() {
         <div className="flex flex-col gap-2">
           <div className="flex items-center gap-3">
             <LogoMark size="sm" />
-            <div>
-              <p className="font-heading text-sm font-bold text-[var(--text)]">
-                © {year} {NAME}
-              </p>
-              <p className="text-xs text-[var(--text-muted)]">
-                Built with Next.js, deployed on Vercel
-              </p>
-            </div>
+            <p className="font-heading text-sm font-bold text-[var(--text)]">
+              © {year} {NAME}
+            </p>
           </div>
         </div>
 

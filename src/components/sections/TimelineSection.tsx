@@ -74,6 +74,17 @@ function TimelineCard({
           <h3 className="font-heading text-lg font-bold text-[var(--text)] sm:text-xl">
             {item.title}
           </h3>
+          {"badge" in item && item.badge && (
+            <span
+              className="rounded-full px-2.5 py-0.5 text-xs font-bold"
+              style={{
+                backgroundColor: "var(--accent-soft)",
+                color: "var(--accent-ink)",
+              }}
+            >
+              {item.badge}
+            </span>
+          )}
           {matchesSkill && selectedSkill && (
             <span className="inline-flex items-center gap-1 rounded-full bg-[var(--primary)] px-2.5 py-0.5 text-[13px] font-semibold text-white">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />

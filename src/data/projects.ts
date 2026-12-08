@@ -15,6 +15,7 @@ export type Project = {
   shortTitle: string;
   tagline: string;
   category: string;
+  tag: string;
   date: string;
   role: string;
   cover: string;
@@ -39,6 +40,7 @@ export const PROJECTS: Project[] = [
     shortTitle: "ChartGlance",
     tagline: "A quick, AI-assisted summary of the patient's ABHA records, built for a better consultation.",
     category: "0 → 1 AI product · HealthTech",
+    tag: "Product Design",
     date: "2026",
     role: "Product manager and solo builder",
     cover: "/projects/chartglance.jpg",
@@ -116,6 +118,7 @@ export const PROJECTS: Project[] = [
     shortTitle: "RenoPlanner",
     tagline: "Your renovation, less uncertain.",
     category: "0 → 1 AI product · Consumer",
+    tag: "Product Design",
     date: "Sept 2026",
     role: "Product manager and solo builder",
     cover: "/projects/renoplanner.jpg",
@@ -194,6 +197,7 @@ export const PROJECTS: Project[] = [
     shortTitle: "AI Networking Copilot",
     tagline: "Turning passive scrolling into meaningful professional networking.",
     category: "AI growth strategy · Concept",
+    tag: "Product Improvement",
     date: "2026",
     role: "Product strategy, research and prototyping",
     cover: "/projects/networking-copilot.jpg",
@@ -259,6 +263,7 @@ export const PROJECTS: Project[] = [
     shortTitle: "redBus Group Trips",
     tagline: "Letting groups vote, pick seats in real time and split payments, without touching redBus's fast solo booking flow.",
     category: "PRD + prototype · Consumer travel",
+    tag: "Product Improvement",
     date: "Aug 2026",
     role: "Product manager (PRD and prototype)",
     cover: "/projects/redbus-group-trips.jpg",
@@ -337,6 +342,7 @@ export const PROJECTS: Project[] = [
     shortTitle: "Emergent analysis",
     tagline: "How Emergent turns a plain-English prompt into a working app, in hours instead of weeks.",
     category: "Product feature analysis",
+    tag: "Product Feature Analysis",
     date: "2026",
     role: "Product analyst",
     cover: "/projects/emergent.jpg",
