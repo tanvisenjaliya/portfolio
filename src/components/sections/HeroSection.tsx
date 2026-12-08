@@ -43,6 +43,7 @@ function HighlightIcon({ name }: { name: string }) {
 export function HeroSection() {
   const prefersReduced = useReducedMotion();
   const [roleIndex, setRoleIndex] = useState(0);
+  const [photoError, setPhotoError] = useState(false);
 
   useEffect(() => {
     if (prefersReduced || ROTATING_ROLES.length <= 1) return;
@@ -52,7 +53,7 @@ export function HeroSection() {
     return () => window.clearInterval(timer);
   }, [prefersReduced]);
 
-  const showPhoto = hasRealText(PROFILE_PHOTO);
+  const showPhoto = hasRealText(PROFILE_PHOTO) && !photoError;
   const currentRole = ROTATING_ROLES[roleIndex] ?? ROLE_LABEL;
 
   return (
@@ -78,14 +79,15 @@ export function HeroSection() {
             <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 lg:p-7 shadow-xs">
               <div className="flex items-center gap-4 lg:flex-col lg:items-center lg:text-center">
                 {showPhoto ? (
-                  <div className="relative h-[72px] w-[72px] shrink-0 overflow-hidden rounded-[25%] border-2 border-[var(--border)] shadow-sm lg:h-36 lg:w-36">
+                  <div className="relative h-[72px] w-[72px] shrink-0 overflow-hidden rounded-[25%] ring-[3px] ring-[var(--primary)] ring-offset-4 ring-offset-[var(--surface)] dark:shadow-[0_0_28px_rgba(139,92,246,0.28)] lg:h-36 lg:w-36">
                     <Image
                       src={PROFILE_PHOTO}
-                      alt={`${NAME} portrait`}
+                      alt={NAME}
                       fill
                       priority
                       sizes="(max-width: 1024px) 72px, 144px"
-                      className="object-cover"
+                      className="object-cover object-[center_20%]"
+                      onError={() => setPhotoError(true)}
                     />
                   </div>
                 ) : (

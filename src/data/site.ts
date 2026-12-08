@@ -42,7 +42,7 @@ export const SITE_URL = "https://tanvisenjaliya.vercel.app"; // update if Vercel
 export const RESUME_FILE = "/resume/Tanvi_Senjaliya_Resume.pdf";
 
 // Set to an image path (e.g. "/images/tanvi.jpg") to replace the TS monogram with a photo.
-export const PROFILE_PHOTO = "TODO: add photo path";
+export const PROFILE_PHOTO = "/images/tanvi.jpg";
 
 export const CONTACT_EMAIL = "tanvisenjaliya24@gmail.com";
 
